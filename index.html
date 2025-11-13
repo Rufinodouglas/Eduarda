@@ -1,0 +1,1064 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fisioterapeuta | Dra. Eduarda Costa</title>
+    <meta name="description" content="Atendimento em fisioterapia ortopédica e esportiva. Reabilitação personalizada e tratamentos para dor lombar, pós-operatório e performance.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #27ae60;
+            --primary-dark: #219653;
+            --primary-light: #d5f5e3;
+            --secondary: #2d3748;
+            --light: #f8fafc;
+            --gray: #6b7280;
+            --white: #ffffff;
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            --radius: 12px;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            line-height: 1.6;
+            color: var(--secondary);
+            background-color: #f9fdfa;
+            background-image: 
+                radial-gradient(circle at 15% 50%, rgba(39, 174, 96, 0.05) 0%, transparent 20%),
+                radial-gradient(circle at 85% 30%, rgba(39, 174, 96, 0.05) 0%, transparent 20%),
+                radial-gradient(circle at 50% 80%, rgba(39, 174, 96, 0.03) 0%, transparent 20%);
+            background-attachment: fixed;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+      
+        .site-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: var(--shadow);
+            z-index: 1000;
+            transition: var(--transition);
+        }
+
+        .header-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+        }
+
+        .brand a {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+
+        .brand-logo {
+            width: 40px;
+            height: 40px;
+            margin-right: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: var(--primary);
+            color: white;
+            border-radius: 50%;
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .nav a {
+            text-decoration: none;
+            color: var(--secondary);
+            font-weight: 500;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .nav a:hover {
+            color: var(--primary);
+        }
+
+        .nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--primary);
+            transition: var(--transition);
+        }
+
+        .nav a:hover::after {
+            width: 100%;
+        }
+
+        .btn-cta {
+            background-color: var(--primary);
+            color: white !important;
+            padding: 10px 20px;
+            border-radius: 30px;
+            transition: var(--transition);
+        }
+
+        .btn-cta:hover {
+            background-color: var(--primary-dark);
+            transform: translateY(-2px);
+        }
+
+        .btn-cta:hover::after {
+            width: 0;
+        }
+
+        .menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--secondary);
+            cursor: pointer;
+        }
+
+       
+        .hero {
+            padding: 150px 0 80px;
+            background: linear-gradient(135deg, rgba(240, 249, 244, 0.9) 0%, rgba(225, 245, 232, 0.8) 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 40%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 70% 20%, rgba(39, 174, 96, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 30% 80%, rgba(39, 174, 96, 0.08) 0%, transparent 50%);
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-text h1 {
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+            color: var(--secondary);
+            line-height: 1.2;
+        }
+
+        .hero-text p {
+            font-size: 1.1rem;
+            color: var(--gray);
+            margin-bottom: 30px;
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            text-align: center;
+        }
+
+        .btn-primary {
+            background-color: var(--primary);
+            color: white;
+            box-shadow: var(--shadow);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-dark);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .btn-outline {
+            border: 2px solid var(--primary);
+            color: var(--primary);
+            background-color: transparent;
+        }
+
+        .btn-outline:hover {
+            background-color: var(--primary);
+            color: white;
+            transform: translateY(-3px);
+        }
+
+        .highlights {
+            list-style: none;
+        }
+
+        .highlights li {
+            margin-bottom: 12px;
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .highlights li i {
+            color: var(--primary);
+            margin-right: 10px;
+            margin-top: 3px;
+        }
+
+        .hero-visual {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero-img {
+            max-width: 100%;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+            background-color: white;
+            padding: 20px;
+        }
+
+        
+        .section {
+            padding: 80px 0;
+            position: relative;
+        }
+
+        .section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(39, 174, 96, 0.03) 0%, transparent 20%),
+                radial-gradient(circle at 90% 70%, rgba(39, 174, 96, 0.03) 0%, transparent 20%);
+            z-index: -1;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+            color: var(--secondary);
+        }
+
+        .section-sub {
+            text-align: center;
+            color: var(--gray);
+            max-width: 700px;
+            margin: 0 auto 50px;
+            font-size: 1.1rem;
+        }
+
+       
+        .services {
+            background-color: rgba(248, 250, 252, 0.7);
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background-color: var(--white);
+            padding: 30px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            text-align: center;
+            border-top: 4px solid var(--primary);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 20% 80%, rgba(39, 174, 96, 0.05) 0%, transparent 50%);
+            z-index: 0;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .card i {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+            color: var(--secondary);
+            position: relative;
+            z-index: 1;
+        }
+
+        .card p {
+            color: var(--gray);
+            position: relative;
+            z-index: 1;
+        }
+
+    
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .about-text h2 {
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+            color: var(--secondary);
+        }
+
+        .about-text p {
+            color: var(--gray);
+            margin-bottom: 25px;
+        }
+
+        .checklist {
+            list-style: none;
+            margin-bottom: 30px;
+        }
+
+        .checklist li {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+
+        .checklist li i {
+            color: var(--primary);
+            margin-right: 10px;
+        }
+
+        .profile-card {
+            background-color: var(--white);
+            border-radius: var(--radius);
+            padding: 30px;
+            box-shadow: var(--shadow);
+            text-align: center;
+            border: 1px solid var(--primary-light);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .profile-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 80% 20%, rgba(39, 174, 96, 0.05) 0%, transparent 50%);
+            z-index: 0;
+        }
+
+        .profile-photo {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            background-color: var(--primary-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            overflow: hidden;
+            border: 3px solid var(--primary);
+            position: relative;
+            z-index: 1;
+        }
+
+        .profile-photo i {
+            font-size: 4rem;
+            color: var(--primary);
+        }
+
+        .profile-meta {
+            position: relative;
+            z-index: 1;
+        }
+
+        .profile-meta h3 {
+            margin-bottom: 10px;
+            color: var(--secondary);
+        }
+
+        .profile-meta p {
+            color: var(--gray);
+            margin-bottom: 15px;
+        }
+
+        .profile-meta a {
+            display: block;
+            color: var(--primary);
+            text-decoration: none;
+            margin-bottom: 8px;
+            transition: var(--transition);
+        }
+
+        .profile-meta a:hover {
+            color: var(--primary-dark);
+        }
+
+        
+        .testimonials-section {
+            background-color: rgba(248, 250, 252, 0.7);
+        }
+
+        .testimonials {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .testimonial {
+            background-color: var(--white);
+            padding: 30px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            position: relative;
+        }
+
+        .testimonial::before {
+            content: """;
+            font-size: 5rem;
+            color: var(--primary-light);
+            position: absolute;
+            top: -10px;
+            left: 10px;
+            line-height: 1;
+        }
+
+        .testimonial p {
+            font-style: italic;
+            color: var(--gray);
+            margin-bottom: 20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .testimonial cite {
+            font-weight: 600;
+            color: var(--secondary);
+        }
+
+       
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+
+        .contact-info h3 {
+            margin-bottom: 20px;
+            color: var(--secondary);
+        }
+
+        .contact-info p {
+            color: var(--gray);
+            margin-bottom: 30px;
+        }
+
+        .form {
+            margin-top: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form label {
+            display: block;
+            margin-bottom: 8px;
+            color: var(--secondary);
+            font-weight: 500;
+        }
+
+        .form input,
+        .form textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            font-family: inherit;
+            transition: var(--transition);
+        }
+
+        .form input:focus,
+        .form textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(39, 174, 96, 0.1);
+        }
+
+        .form-actions {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .contact-details {
+            margin-top: 30px;
+        }
+
+        .contact-details h3 {
+            margin-bottom: 20px;
+            color: var(--secondary);
+        }
+
+        .contact-info-list {
+            list-style: none;
+        }
+
+        .contact-info-list li {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+
+        .contact-info-list li i {
+            color: var(--primary);
+            margin-right: 10px;
+            width: 20px;
+        }
+
+        .contact-info-list a {
+            color: var(--secondary);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .contact-info-list a:hover {
+            color: var(--primary);
+        }
+
+        .map-placeholder {
+            height: 200px;
+            background-color: var(--light);
+            border-radius: var(--radius);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gray);
+            margin-top: 20px;
+            border: 1px dashed var(--primary-light);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .map-placeholder::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 30% 70%, rgba(39, 174, 96, 0.05) 0%, transparent 50%);
+        }
+
+       
+        .site-footer {
+            background-color: var(--secondary);
+            color: white;
+            padding: 50px 0 20px;
+            position: relative;
+        }
+
+        .site-footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                radial-gradient(circle at 20% 80%, rgba(255, 255, 255, 0.03) 0%, transparent 50%);
+        }
+
+        .footer-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            padding-bottom: 30px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-nav {
+            display: flex;
+            gap: 20px;
+        }
+
+        .footer-nav a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-nav a:hover {
+            color: white;
+        }
+
+        .copyright {
+            width: 100%;
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        
+        @media (max-width: 992px) {
+            .hero-grid,
+            .about-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .hero-text h1 {
+                font-size: 2.3rem;
+            }
+            
+            .hero::before {
+                width: 100%;
+                opacity: 0.3;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav {
+                position: fixed;
+                top: 70px;
+                left: 0;
+                width: 100%;
+                background-color: white;
+                flex-direction: column;
+                padding: 20px;
+                box-shadow: var(--shadow);
+                transform: translateY(-100%);
+                opacity: 0;
+                visibility: hidden;
+                transition: var(--transition);
+                z-index: 999;
+            }
+
+            .nav.show {
+                transform: translateY(0);
+                opacity: 1;
+                visibility: visible;
+            }
+
+            .menu-btn {
+                display: block;
+            }
+
+            .hero-cta {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+            }
+
+            .form-actions {
+                flex-direction: column;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero-text h1 {
+                font-size: 2rem;
+            }
+
+            .section-title {
+                font-size: 1.8rem;
+            }
+
+            .footer-inner {
+                flex-direction: column;
+                gap: 20px;
+                text-align: center;
+            }
+
+            .footer-nav {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+   
+    <header class="site-header">
+        <div class="container">
+            <div class="header-inner">
+                <div class="brand">
+                    <a href="#home">
+                        <div class="brand-logo">
+                            <i class="fas fa-stethoscope"></i>
+                        </div>
+                        <span>Dra. Eduarda Costa</span>
+                    </a>
+                </div>
+
+                <nav id="nav" class="nav">
+                    <a href="#services">Serviços</a>
+                    <a href="#about">Sobre</a>
+                    <a href="#testimonials">Depoimentos</a>
+                    <a href="#contact" class="btn-cta">Agende sua consulta</a>
+                </nav>
+
+                <button id="menuBtn" class="menu-btn" aria-label="Abrir menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+ 
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-text">
+                    <h1>Recupere sua mobilidade. Viva sem dor.</h1>
+                    <p>Fisioterapia ortopédica e esportiva com plano individualizado, avaliação funcional e acompanhamento profissional.</p>
+                    <div class="hero-cta">
+                        <a href="#contact" class="btn btn-primary">Agende sua avaliação</a>
+                        <a href="#services" class="btn btn-outline">Nossos serviços</a>
+                    </div>
+                    <ul class="highlights">
+                        <li><i class="fas fa-map-marker-alt"></i> Atendimento presencial e domiciliar</li>
+                        <li><i class="fas fa-hand-holding-medical"></i> Terapia manual, mobilização, liberação miofascial e manipulações para alívio da dor</li>
+                        <li><i class="fas fa-user-md"></i> Atendimento humanizado baseado em evidências científicas</li>
+                    </ul>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-img">
+                        <svg viewBox="0 0 400 300" width="100%" height="100%">
+                            <rect x="10" y="10" width="380" height="280" rx="16" fill="#f0f9f4"/>
+                            <g transform="translate(40,40)">
+                                <ellipse cx="160" cy="170" rx="110" ry="20" opacity="0.06" fill="#27ae60"/>
+                                <rect x="80" y="130" width="80" height="8" rx="4" fill="#a3e4b9"/>
+                                <path d="M50 140 Q120 100 190 140" stroke="#a3e4b9" stroke-width="8" fill="none" stroke-linecap="round"/>
+                                <circle cx="160" cy="100" r="30" fill="#27ae60" opacity="0.1"/>
+                                <path d="M140 90 L160 110 L180 80" stroke="#27ae60" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="services" class="section services">
+        <div class="container">
+            <h2 class="section-title">Nossos Serviços</h2>
+            <p class="section-sub">Tratamentos baseados em evidências e exercício terapêutico para sua recuperação.</p>
+            
+            <div class="cards">
+                <article class="card">
+                    <i class="fas fa-procedures"></i>
+                    <h3>Reabilitação Pós-operatória</h3>
+                    <p>Protocolos personalizados para recuperar força, amplitude e função após cirurgia.</p>
+                </article>
+                
+                <article class="card">
+                    <i class="fas fa-bone"></i>
+                    <h3>Fisioterapia Ortopédica</h3>
+                    <p>Tratamento de dores articulares e musculares com técnicas manuais e exercícios.</p>
+                </article>
+
+                <article class="card">
+                    <i class="fas fa-home"></i>
+                    <h3>Atendimento Domiciliar</h3>
+                    <p>Sessões em casa para pacientes com mobilidade reduzida ou pós-alta hospitalar.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="about" class="section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2>Sobre a Dra. Eduarda Costa</h2>
+                    <p>Fisioterapeuta com formação em osteopatia e especialização em fisioterapia esportiva. Foco no atendimento humano, avaliação detalhada e planos de tratamento objetivos para resultados reais.</p>
+                    <ul class="checklist">
+                        <li><i class="fas fa-check"></i> CREFITO: 123456-F</li>
+                        <li><i class="fas fa-check"></i> 5 anos de experiência</li>
+                        <li><i class="fas fa-check"></i> Especialização em Fisioterapia Ortopédica</li>
+                        <li><i class="fas fa-check"></i> Formação em Osteopatia</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline" id="downloadCV">Baixar Currículo (PDF)</a>
+                </div>
+                <div class="profile-card">
+                    <div class="profile-photo">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <div class="profile-meta">
+                        <h3>Dra. Eduarda Costa</h3>
+                        <p>Fisioterapeuta • Especialista em Ortopedia e Terapia Manual</p>
+                        <a href="mailto:eduardarufinocosta@gmail.com"><i class="fas fa-envelope"></i> eduardarufinocosta@gmail.com</a>
+                        <a href="tel:+5522999435583"><i class="fas fa-phone"></i> +55 (22) 99943-5583</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="testimonials" class="section testimonials-section">
+        <div class="container">
+            <h2 class="section-title">Depoimentos</h2>
+            <p class="section-sub">O que nossos pacientes dizem sobre o tratamento</p>
+            
+            <div class="testimonials">
+                <blockquote class="testimonial">
+                    <p>"Recuperei totalmente da minha cirurgia e voltei a correr. Atendimento excelente e muito profissional!"</p>
+                    <cite>— Carlos Silva</cite>
+                </blockquote>
+
+                <blockquote class="testimonial">
+                    <p>"Profissional dedicada e muito atenciosa. Recomendo para qualquer dor muscular ou problema ortopédico."</p>
+                    <cite>— Mariana Oliveira</cite>
+                </blockquote>
+
+                <blockquote class="testimonial">
+                    <p>"Atendimento domiciliar foi fundamental na minha recuperação pós-cirúrgica. Muito obrigada, Dra. Eduarda!"</p>
+                    <cite>— João Santos</cite>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+   
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Agende sua avaliação</h2>
+                    <p>Preencha o formulário ou entre em contato diretamente para marcar sua primeira avaliação.</p>
+
+                    <form id="contactForm" class="form">
+                        <div class="form-group">
+                            <label for="name">Nome completo</label>
+                            <input id="name" name="name" type="text" required minlength="2">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Telefone/WhatsApp</label>
+                            <input id="phone" name="phone" type="tel" required placeholder="(22) 99943-5583">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Mensagem</label>
+                            <textarea id="message" name="message" rows="4" required placeholder="Descreva brevemente seu caso ou motivo do agendamento"></textarea>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary">Enviar mensagem</button>
+                            <a class="btn btn-outline" id="whatsappBtn" href="https://wa.me/5522999435583?text=Olá,%20gostaria%20de%20agendar%20uma%20avaliação." target="_blank" rel="noopener">
+                                <i class="fab fa-whatsapp"></i> WhatsApp
+                            </a>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="contact-details">
+                    <h3>Informações de contato</h3>
+                    <ul class="contact-info-list">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Endereço:</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+5522999435583">+55 (22) 99943-5583</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:eduardarufinocosta@gmail.com">eduardarufinocosta@gmail.com</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-clock"></i>
+                            <span>Horário de atendimento: Segunda a Sexta, 8:00 às 18:00</span>
+                        </li>
+                    </ul>
+
+                    <div class="map-placeholder">
+                        <p>Mapa da localização</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-inner">
+                <p>Dra. Eduarda Costa - Fisioterapeuta</p>
+                <nav class="footer-nav">
+                    <a href="#privacy">Política de privacidade</a>
+                    <a href="#terms">Termos de uso</a>
+                </nav>
+            </div>
+            <div class="copyright">
+                <p>© <span id="year"></span> Dra. Eduarda Costa. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+          
+            document.getElementById('year').textContent = new Date().getFullYear();
+
+          
+            const menuBtn = document.getElementById('menuBtn');
+            const nav = document.getElementById('nav');
+            menuBtn.addEventListener('click', () => {
+                nav.classList.toggle('show');
+                menuBtn.querySelector('i').classList.toggle('fa-bars');
+                menuBtn.querySelector('i').classList.toggle('fa-times');
+            });
+
+          
+            document.querySelectorAll('a[href^="#"]').forEach(a => {
+                a.addEventListener('click', function(e) {
+                    if (this.getAttribute('href') === '#') return;
+                    
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        e.preventDefault();
+                        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                        
+                       
+                        nav.classList.remove('show');
+                        menuBtn.querySelector('i').classList.add('fa-bars');
+                        menuBtn.querySelector('i').classList.remove('fa-times');
+                    }
+                });
+            });
+
+          
+            const form = document.getElementById('contactForm');
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                const name = encodeURIComponent(form.name.value.trim());
+                const phone = encodeURIComponent(form.phone.value.trim());
+                const message = encodeURIComponent(form.message.value.trim());
+                const subject = encodeURIComponent('Agendamento - Site Dra. Eduarda Costa');
+                const body = encodeURIComponent(`Nome: ${name}\nTelefone: ${phone}\n\nMensagem:\n${message}`);
+                
+               
+                window.location.href = `mailto:eduardarufinocosta@gmail.com?subject=${subject}&body=${body}`;
+            });
+
+         
+            const downloadBtn = document.getElementById('downloadCV');
+            if (downloadBtn) {
+                downloadBtn.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    alert('Em breve disponível para download. Entre em contato para mais informações.');
+                });
+            }
+
+            
+            const phoneInput = document.getElementById('phone');
+            phoneInput.addEventListener('input', function(e) {
+                let v = this.value.replace(/\D/g, '');
+                if (v.length > 11) v = v.slice(0, 11);
+                
+                if (v.length <= 2) this.value = v;
+                else if (v.length <= 6) this.value = `(${v.slice(0, 2)}) ${v.slice(2)}`;
+                else if (v.length <= 10) this.value = `(${v.slice(0, 2)}) ${v.slice(2, 6)}-${v.slice(6)}`;
+                else this.value = `(${v.slice(0, 2)}) ${v.slice(2, 7)}-${v.slice(7)}`;
+            });
+
+          
+            document.addEventListener('click', function(e) {
+                if (!nav.contains(e.target) && !menuBtn.contains(e.target) && nav.classList.contains('show')) {
+                    nav.classList.remove('show');
+                    menuBtn.querySelector('i').classList.add('fa-bars');
+                    menuBtn.querySelector('i').classList.remove('fa-times');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
